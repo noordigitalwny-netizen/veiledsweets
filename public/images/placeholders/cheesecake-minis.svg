@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Illustration of mini cookies-and-cream cheesecakes">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF0E4"/><stop offset="1" stop-color="#DCE0CB"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55"><stop offset="0" stop-color="#ffffff" stop-opacity="0.7"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#bg)"/>
+<circle cx="60" cy="60" r="3" fill="#ffffff" opacity="0.55"/><circle cx="60" cy="180" r="3" fill="#ffffff" opacity="0.55"/><circle cx="60" cy="300" r="3" fill="#ffffff" opacity="0.55"/><circle cx="60" cy="420" r="3" fill="#ffffff" opacity="0.55"/><circle cx="60" cy="540" r="3" fill="#ffffff" opacity="0.55"/><circle cx="60" cy="660" r="3" fill="#ffffff" opacity="0.55"/><circle cx="60" cy="780" r="3" fill="#ffffff" opacity="0.55"/><circle cx="60" cy="900" r="3" fill="#ffffff" opacity="0.55"/><circle cx="180" cy="60" r="3" fill="#ffffff" opacity="0.55"/><circle cx="180" cy="180" r="3" fill="#ffffff" opacity="0.55"/><circle cx="180" cy="300" r="3" fill="#ffffff" opacity="0.55"/><circle cx="180" cy="420" r="3" fill="#ffffff" opacity="0.55"/><circle cx="180" cy="540" r="3" fill="#ffffff" opacity="0.55"/><circle cx="180" cy="660" r="3" fill="#ffffff" opacity="0.55"/><circle cx="180" cy="780" r="3" fill="#ffffff" opacity="0.55"/><circle cx="180" cy="900" r="3" fill="#ffffff" opacity="0.55"/><circle cx="300" cy="60" r="3" fill="#ffffff" opacity="0.55"/><circle cx="300" cy="180" r="3" fill="#ffffff" opacity="0.55"/><circle cx="300" cy="300" r="3" fill="#ffffff" opacity="0.55"/><circle cx="300" cy="420" r="3" fill="#ffffff" opacity="0.55"/><circle cx="300" cy="540" r="3" fill="#ffffff" opacity="0.55"/><circle cx="300" cy="660" r="3" fill="#ffffff" opacity="0.55"/><circle cx="300" cy="780" r="3" fill="#ffffff" opacity="0.55"/><circle cx="300" cy="900" r="3" fill="#ffffff" opacity="0.55"/><circle cx="420" cy="60" r="3" fill="#ffffff" opacity="0.55"/><circle cx="420" cy="180" r="3" fill="#ffffff" opacity="0.55"/><circle cx="420" cy="300" r="3" fill="#ffffff" opacity="0.55"/><circle cx="420" cy="420" r="3" fill="#ffffff" opacity="0.55"/><circle cx="420" cy="540" r="3" fill="#ffffff" opacity="0.55"/><circle cx="420" cy="660" r="3" fill="#ffffff" opacity="0.55"/><circle cx="420" cy="780" r="3" fill="#ffffff" opacity="0.55"/><circle cx="420" cy="900" r="3" fill="#ffffff" opacity="0.55"/><circle cx="540" cy="60" r="3" fill="#ffffff" opacity="0.55"/><circle cx="540" cy="180" r="3" fill="#ffffff" opacity="0.55"/><circle cx="540" cy="300" r="3" fill="#ffffff" opacity="0.55"/><circle cx="540" cy="420" r="3" fill="#ffffff" opacity="0.55"/><circle cx="540" cy="540" r="3" fill="#ffffff" opacity="0.55"/><circle cx="540" cy="660" r="3" fill="#ffffff" opacity="0.55"/><circle cx="540" cy="780" r="3" fill="#ffffff" opacity="0.55"/><circle cx="540" cy="900" r="3" fill="#ffffff" opacity="0.55"/><circle cx="660" cy="60" r="3" fill="#ffffff" opacity="0.55"/><circle cx="660" cy="180" r="3" fill="#ffffff" opacity="0.55"/><circle cx="660" cy="300" r="3" fill="#ffffff" opacity="0.55"/><circle cx="660" cy="420" r="3" fill="#ffffff" opacity="0.55"/><circle cx="660" cy="540" r="3" fill="#ffffff" opacity="0.55"/><circle cx="660" cy="660" r="3" fill="#ffffff" opacity="0.55"/><circle cx="660" cy="780" r="3" fill="#ffffff" opacity="0.55"/><circle cx="660" cy="900" r="3" fill="#ffffff" opacity="0.55"/><circle cx="780" cy="60" r="3" fill="#ffffff" opacity="0.55"/><circle cx="780" cy="180" r="3" fill="#ffffff" opacity="0.55"/><circle cx="780" cy="300" r="3" fill="#ffffff" opacity="0.55"/><circle cx="780" cy="420" r="3" fill="#ffffff" opacity="0.55"/><circle cx="780" cy="540" r="3" fill="#ffffff" opacity="0.55"/><circle cx="780" cy="660" r="3" fill="#ffffff" opacity="0.55"/><circle cx="780" cy="780" r="3" fill="#ffffff" opacity="0.55"/><circle cx="780" cy="900" r="3" fill="#ffffff" opacity="0.55"/>
+<rect width="800" height="1000" fill="url(#glow)"/>
+<ellipse cx="400" cy="800" rx="290" ry="52" fill="#3B2A22" opacity="0.10"/>
+<ellipse cx="400" cy="780" rx="300" ry="58" fill="#FFFDF8"/>
+<ellipse cx="400" cy="772" rx="250" ry="40" fill="none" stroke="#E8D8C4" stroke-width="4"/>
+
+<path d="M220 670 L360 670 L345 760 L235 760 Z" fill="#FFFDF8" stroke="#E8D8C4" stroke-width="3"/>
+<rect x="220" y="660" width="140" height="22" rx="8" fill="#2F2420"/>
+<ellipse cx="290" cy="650" rx="60" ry="26" fill="#FFF8EE"/>
+<circle cx="272" cy="640" r="5" fill="#2F2420"/><circle cx="304" cy="646" r="4" fill="#2F2420"/>
+<circle cx="318" cy="632" r="16" fill="#2F2420"/>
+<path d="M440 670 L580 670 L565 760 L455 760 Z" fill="#FFFDF8" stroke="#E8D8C4" stroke-width="3"/>
+<rect x="440" y="660" width="140" height="22" rx="8" fill="#2F2420"/>
+<ellipse cx="510" cy="650" rx="60" ry="26" fill="#FFF8EE"/>
+<circle cx="492" cy="640" r="5" fill="#2F2420"/><circle cx="524" cy="646" r="4" fill="#2F2420"/>
+<circle cx="538" cy="632" r="16" fill="#2F2420"/>
+<path d="M330 560 L470 560 L455 650 L345 650 Z" fill="#FFFDF8" stroke="#E8D8C4" stroke-width="3"/>
+<rect x="330" y="550" width="140" height="22" rx="8" fill="#2F2420"/>
+<ellipse cx="400" cy="540" rx="60" ry="26" fill="#FFF8EE"/>
+<circle cx="382" cy="530" r="5" fill="#2F2420"/><circle cx="414" cy="536" r="4" fill="#2F2420"/>
+<circle cx="428" cy="522" r="16" fill="#2F2420"/>
+</svg>

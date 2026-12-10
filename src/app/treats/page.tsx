@@ -8,7 +8,7 @@ import { TreatCard } from "@/components/TreatCard";
 export const metadata: Metadata = pageMetadata({
   title: "Treats",
   description:
-    "Custom cakes, cookies, cupcakes, pastries, macarons and gift boxes from Veiled Sweets, all made to order. Order via Instagram or Facebook.",
+    "Cupcakes, custom dipped Oreos, dipped pretzels, gelatin-free marshmallow pops, Oreo cheesecake minis and celebration cakes from Veiled Sweets, all made to order. Order via Instagram or Facebook.",
   path: "/treats",
 });
 

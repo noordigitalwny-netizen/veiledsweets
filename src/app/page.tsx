@@ -28,7 +28,7 @@ export default function Home() {
               Sweets made <em className="text-rose-deep">just for you</em>
             </h1>
             <p className="mt-5 max-w-md text-lg leading-relaxed text-mocha">
-              Custom cakes, buttery pastries and cookies, baked fresh in small batches for your celebrations and everyday cravings.
+              Cupcakes, dipped Oreos and pretzels, marshmallow pops and celebration cakes, made with grace for your special events in Buffalo & WNY.
             </p>
             <OrderButtons className="mt-8" />
             <p className="mt-5 flex max-w-md items-start gap-2 text-sm text-mocha">
@@ -50,8 +50,8 @@ export default function Home() {
         <ul className="mx-auto grid max-w-6xl gap-6 px-5 py-8 text-center sm:grid-cols-3 sm:px-8">
           {[
             ["Made to Order", "Nothing sits on a shelf. Every order is baked fresh for your date."],
-            ["Custom Designs", "Colors, flavors and themes tailored to your celebration."],
-            ["Small Batch", "Real butter, good chocolate and careful hands."],
+            ["Custom Designs", "Colors, flavors and themes to match your event."],
+            ["Gelatin-Free Options", "Our marshmallow pops are 100% gelatin-free and vegetarian."],
           ].map(([title, body]) => (
             <li key={title}>
               <p className="font-serif text-2xl font-semibold text-cocoa">{title}</p>

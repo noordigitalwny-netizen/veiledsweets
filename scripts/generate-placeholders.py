@@ -153,6 +153,55 @@ def brownies():
     return out
 
 
+def dipped_oreos():
+    out = ""
+    for i, (cx, cy) in enumerate([(280, 690), (400, 700), (520, 690), (340, 590), (460, 590)]):
+        coat = ["#F3D4CF", "#FFFDF8", "#C98B8B", "#FFFDF8", "#F3D4CF"][i]
+        out += f'''
+<circle cx="{cx}" cy="{cy}" r="62" fill="{coat}"/>
+<circle cx="{cx}" cy="{cy}" r="62" fill="none" stroke="#3B2A22" stroke-opacity="0.12" stroke-width="3"/>
+<path d="M{cx-40} {cy-10} q20 -16 40 0 q20 16 40 0" stroke="#B5485A" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="{cx-20}" cy="{cy+22}" r="4" fill="#C08A52"/><circle cx="{cx+18}" cy="{cy+18}" r="4" fill="#ffffff"/>'''
+    return out
+
+
+def dipped_pretzels():
+    out = ""
+    for i, x in enumerate([290, 360, 430, 500]):
+        coat = ["#F3D4CF", "#4A2E22", "#FFFDF8", "#C98B8B"][i]
+        out += f'''
+<g transform="rotate({-8 + i * 5} {x} 600)">
+<rect x="{x-14}" y="420" width="28" height="350" rx="14" fill="#C98A4F"/>
+<rect x="{x-18}" y="420" width="36" height="260" rx="18" fill="{coat}"/>
+<circle cx="{x-6}" cy="470" r="3" fill="#ffffff"/><circle cx="{x+7}" cy="520" r="3" fill="#B5485A"/><circle cx="{x-4}" cy="580" r="3" fill="#C08A52"/>
+</g>'''
+    return out
+
+
+def marshmallow_pops():
+    out = ""
+    for i, (x, y) in enumerate([(300, 520), (400, 480), (500, 520)]):
+        coat = ["#F3D4CF", "#FFFDF8", "#E8B4B8"][i]
+        out += f'''
+<rect x="{x-4}" y="{y+60}" width="8" height="200" rx="4" fill="#FFFDF8" stroke="#E8D8C4" stroke-width="2"/>
+<rect x="{x-45}" y="{y-30}" width="90" height="95" rx="18" fill="#FFFFFF"/>
+<path d="M{x-45} {y+10} h90 v37 a18 18 0 0 1 -18 18 h-54 a18 18 0 0 1 -18 -18 z" fill="{coat}"/>
+<circle cx="{x-15}" cy="{y+35}" r="4" fill="#B5485A"/><circle cx="{x+15}" cy="{y+45}" r="4" fill="#C08A52"/>'''
+    return out
+
+
+def cheesecake_minis():
+    out = ""
+    for cx, cy in [(290, 690), (510, 690), (400, 580)]:
+        out += f'''
+<path d="M{cx-70} {cy-20} L{cx+70} {cy-20} L{cx+55} {cy+70} L{cx-55} {cy+70} Z" fill="#FFFDF8" stroke="#E8D8C4" stroke-width="3"/>
+<rect x="{cx-70}" y="{cy-30}" width="140" height="22" rx="8" fill="#2F2420"/>
+<ellipse cx="{cx}" cy="{cy-40}" rx="60" ry="26" fill="#FFF8EE"/>
+<circle cx="{cx-18}" cy="{cy-50}" r="5" fill="#2F2420"/><circle cx="{cx+14}" cy="{cy-44}" r="4" fill="#2F2420"/>
+<circle cx="{cx+28}" cy="{cy-58}" r="16" fill="#2F2420"/>'''
+    return out
+
+
 ITEMS = {
     "celebration-cake": ("rose", layer_cake(), "Illustration of a layered celebration cake"),
     "vanilla-cake": ("cream", layer_cake("#FFF4E0", "#C08A52", "#FFFDF8"), "Illustration of a vanilla bean layer cake"),
@@ -164,6 +213,10 @@ ITEMS = {
     "cinnamon-rolls": ("caramel", cinnamon_rolls(), "Illustration of glazed cinnamon rolls"),
     "gift-box": ("blush", gift_box(), "Illustration of a Veiled Sweets gift box"),
     "brownies": ("cream", brownies(), "Illustration of fudgy brownies"),
+    "dipped-oreos": ("blush", dipped_oreos(), "Illustration of candy-dipped cookies"),
+    "dipped-pretzels": ("caramel", dipped_pretzels(), "Illustration of dipped pretzel rods"),
+    "marshmallow-pops": ("rose", marshmallow_pops(), "Illustration of dipped marshmallow pops"),
+    "cheesecake-minis": ("sage", cheesecake_minis(), "Illustration of mini cookies-and-cream cheesecakes"),
 }
 
 for name, (bg, body, label) in ITEMS.items():

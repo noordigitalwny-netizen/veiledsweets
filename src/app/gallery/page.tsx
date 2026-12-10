@@ -8,7 +8,7 @@ import { InstagramButton } from "@/components/SocialButtons";
 export const metadata: Metadata = pageMetadata({
   title: "Gallery",
   description:
-    "Recent made-to-order cakes, pastries and cookies from Veiled Sweets. Follow along on Instagram and Facebook.",
+    "Recent made-to-order cupcakes, cakes and dipped treats from Veiled Sweets. Follow along on Instagram and Facebook.",
   path: "/gallery",
 });
 

@@ -3,7 +3,7 @@ import type { GalleryImage } from "@/config/site";
 
 export function GalleryGrid({ images }: { images: readonly GalleryImage[] }) {
   return (
-    <ul className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+    <ul className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
       {images.map((img, i) => {
         const tile = (
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-linen">
@@ -11,7 +11,7 @@ export function GalleryGrid({ images }: { images: readonly GalleryImage[] }) {
               src={img.src}
               alt={img.alt}
               fill
-              sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"
+              sizes="(min-width: 768px) 33vw, 50vw"
               className="object-cover transition-transform duration-500 hover:scale-[1.04]"
             />
           </div>

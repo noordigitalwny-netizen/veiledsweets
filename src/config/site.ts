@@ -51,48 +51,44 @@ export const siteConfig = {
   // ── Brand ──────────────────────────────────────────────────────────────
   name: "Veiled Sweets",
   domain: "https://www.veiledsweets.com",
-  tagline: "Handcrafted pastries, cakes & cookies, made to order.",
+  tagline: "Elegant custom treats for your special events, made to order.",
   description:
-    "Veiled Sweets is a small made-to-order bakery creating custom cakes, pastries, cookies and sweet boxes for birthdays, weddings, Eid, showers and everyday treats. Order via Instagram or Facebook.",
+    "Veiled Sweets makes elegant custom treats for special events in Buffalo, NY & Western New York: cupcakes, dipped Oreos, dipped pretzels, gelatin-free marshmallow pops, cheesecake minis and celebration cakes. Everything is made to order. Order by DM on Instagram or Facebook.",
 
   /**
-   * Optional area served, e.g. "Buffalo, NY & surrounding areas". Shown in
-   * structured data only when set. Never put a street address here.
-   * TODO(placeholder): confirm with the baker before filling in.
+   * Area served, from the bakery's own Instagram/Facebook bios. Used in
+   * structured data. Never put a street address here. Set to undefined to hide.
    */
-  serviceArea: undefined as string | undefined,
+  serviceArea: "Buffalo, NY & Western New York" as string | undefined,
 
   // ── SEO ────────────────────────────────────────────────────────────────
   seo: {
-    title: "Veiled Sweets | Made-to-Order Cakes, Pastries & Cookies",
+    title: "Veiled Sweets | Custom Cupcakes, Dipped Treats & Cakes in Buffalo, NY",
     description:
-      "Custom cakes, pastries, cookies and sweet boxes, baked fresh to order in small batches. Order by DM on Instagram or Facebook. No storefront; pickup or delivery is arranged privately.",
+      "Made-to-order cupcakes, dipped Oreos, dipped pretzels, gelatin-free marshmallow pops and celebration cakes in Buffalo, NY & WNY. Order by DM on Instagram or Facebook. No storefront; pickup or delivery is arranged privately.",
     keywords: [
-      "made to order bakery",
-      "custom cakes",
-      "celebration cakes",
-      "cookies",
-      "pastries",
-      "cupcakes",
-      "macarons",
-      "dessert boxes",
+      "made to order desserts Buffalo NY",
+      "custom cupcakes Buffalo",
+      "chocolate covered Oreos",
+      "dipped pretzels",
+      "gelatin-free marshmallow pops",
+      "custom birthday cake WNY",
+      "dessert table treats",
       "Veiled Sweets",
     ],
   },
 
   // ── Social & profiles ──────────────────────────────────────────────────
   instagram: {
-    // TODO(placeholder): replace with the real Instagram handle and URL.
     handle: "@veiledsweets",
-    url: "https://www.instagram.com/veiledsweets",
-    // Opens a DM thread directly. TODO(placeholder): uses the same handle.
+    url: "https://www.instagram.com/veiledsweets/",
+    // Opens a DM thread directly.
     dmUrl: "https://ig.me/m/veiledsweets",
   },
   facebook: {
-    // TODO(placeholder): replace with the real Facebook Page URL.
-    pageUrl: "https://www.facebook.com/veiledsweets",
-    // Messenger link to the Page. TODO(placeholder): uses the same page name.
-    messengerUrl: "https://m.me/veiledsweets",
+    pageUrl: "https://www.facebook.com/p/Veiledsweets-61596628988628/",
+    // Messenger link to the Page (by Page ID).
+    messengerUrl: "https://m.me/61596628988628",
   },
   /**
    * Google Business Profile (optional). Leave as `undefined` to hide the link.
@@ -110,7 +106,7 @@ export const siteConfig = {
     steps: [
       {
         title: "Send a message",
-        body: "DM us on Instagram or Facebook with your date, the treats you'd like, and how many people you're serving.",
+        body: "DM us on Instagram or Facebook with your date, theme and guest count.",
       },
       {
         title: "Design it together",
@@ -144,73 +140,78 @@ export const siteConfig = {
         a: "No. Veiled Sweets is a made-to-order bakery with no walk-in storefront. Everything is baked fresh for confirmed orders only.",
       },
       {
+        q: "Are your marshmallow pops gelatin-free?",
+        a: "Yes. Our marshmallows are 100% gelatin-free and vegetarian.",
+      },
+      {
         q: "Do you handle allergies or dietary requests?",
         a: "Tell us about any allergies when you message, and we'll be upfront about what we can and can't safely accommodate.",
       },
     ],
   },
 
-  // ── Featured treats (placeholders until real photos are added) ─────────
+  // ── Featured treats (real photos in /public/images/treats/) ────────────
   // To use a real photo: put it in /public/images/treats/ and set `image`
   // to "/images/treats/your-photo.jpg".
   featuredTreats: [
+    // From the Veiled Sweets menu posted on Instagram. "Standard" prices are
+    // per dozen; custom designs start at the higher price.
+    {
+      name: "Freshly Baked Cupcakes",
+      description: "Vanilla or chocolate base with smooth vanilla, chocolate or cream cheese frosting.",
+      tag: "Bestseller",
+      priceHint: "$30/dozen · Custom $35+",
+      image: "/images/treats/cupcakes-baby-shower.jpg",
+      imageAlt: "Pink and blue frosted cupcakes on a tiered stand with an Oh Baby topper",
+    },
+    {
+      name: "Custom Dipped Oreos",
+      description: "Classic Oreos fully coated in a smooth, glossy candy shell, decorated to your theme.",
+      tag: "Custom",
+      priceHint: "$24/dozen · Custom $30+",
+      image: "/images/treats/dipped-oreo-pop.jpg",
+      imageAlt: "White candy-dipped Oreo pop with blue drizzle and pearl sprinkles",
+    },
     {
       name: "Celebration Cakes",
-      description: "Layered sponge, silky buttercream and fresh fruit, designed around your theme.",
+      description: "Birthday and special-occasion cakes, like our red velvet, decorated around your theme. Message us for a quote.",
       tag: "Custom",
-      priceHint: "From $55",
-      image: "/images/placeholders/celebration-cake.svg",
-      imageAlt: "Layered celebration cake topped with berries",
+      image: "/images/treats/red-velvet-cake.jpg",
+      imageAlt: "Red velvet cake topped with red velvet crumbs and piped cream cheese frosting",
     },
     {
-      name: "Signature Cookies",
-      description: "Thick, chewy cookies with brown butter and good chocolate. Boxes of 6 or 12.",
-      tag: "Bestseller",
-      priceHint: "From $18",
-      image: "/images/placeholders/cookies.svg",
-      imageAlt: "Chocolate chip cookies",
+      name: "Gelatin-Free Marshmallow Pops",
+      description: "Our marshmallows are 100% gelatin-free and vegetarian, dipped and decorated on a stick.",
+      priceHint: "$24/dozen · Custom $30+",
+      image: "/images/placeholders/marshmallow-pops.svg",
+      imageAlt: "Dipped marshmallow pops",
     },
     {
-      name: "Cupcakes",
-      description: "Soft cupcakes with piped frosting in your colors. Perfect for parties.",
-      priceHint: "From $30 / dozen",
-      image: "/images/placeholders/cupcakes.svg",
-      imageAlt: "Two frosted cupcakes",
+      name: "Dipped Pretzels",
+      description: "The perfect sweet and salty twist, with a clean 1-inch handle.",
+      priceHint: "$15/dozen · Custom $22+",
+      image: "/images/treats/dipped-pretzels.jpg",
+      imageAlt: "Green and white dipped pretzel rods in holographic favor bags with a thank-you tag",
     },
     {
-      name: "Buttery Pastries",
-      description: "Flaky croissants and laminated pastries for brunches and gatherings.",
-      tag: "Weekend",
-      image: "/images/placeholders/croissants.svg",
-      imageAlt: "Golden croissants",
-    },
-    {
-      name: "Macarons",
-      description: "Delicate almond shells with ganache and buttercream fillings in pastel shades.",
-      image: "/images/placeholders/macarons.svg",
-      imageAlt: "Pastel macarons stacked on a plate",
-    },
-    {
-      name: "Sweet Gift Boxes",
-      description: "Curated assortments for Eid, holidays, thank-yous and favors.",
-      tag: "Seasonal",
-      image: "/images/placeholders/gift-box.svg",
-      imageAlt: "Gift box tied with a dusty rose ribbon",
+      name: "Oreo Cheesecake Minis",
+      description: "Creamy no-bake Oreo cheesecake on an Oreo cookie crust, topped with whipped cream and Oreo crumbs.",
+      tag: "New",
+      priceHint: "$4 each · 6 for $21 · 12 for $40",
+      image: "/images/treats/oreo-cheesecake-minis.jpg",
+      imageAlt: "Box of mini Oreo cheesecakes topped with whipped cream and Oreo crumbs",
     },
   ] satisfies Treat[],
 
   // ── Gallery fallback (shown until a live Instagram feed is connected) ──
+  // Photos supplied by Veiled Sweets (also posted on Instagram).
   galleryImages: [
-    { src: "/images/placeholders/celebration-cake.svg", alt: "Celebration cake with berries" },
-    { src: "/images/placeholders/berry-tart.svg", alt: "Berry tart" },
-    { src: "/images/placeholders/cookies.svg", alt: "Chocolate chip cookies" },
-    { src: "/images/placeholders/cinnamon-rolls.svg", alt: "Glazed cinnamon rolls" },
-    { src: "/images/placeholders/macarons.svg", alt: "Pastel macarons" },
-    { src: "/images/placeholders/vanilla-cake.svg", alt: "Vanilla bean layer cake" },
-    { src: "/images/placeholders/cupcakes.svg", alt: "Frosted cupcakes" },
-    { src: "/images/placeholders/brownies.svg", alt: "Fudgy brownies" },
-    { src: "/images/placeholders/croissants.svg", alt: "Croissants" },
-    { src: "/images/placeholders/gift-box.svg", alt: "Veiled Sweets gift box" },
+    { src: "/images/treats/cupcakes-gold-toppers.jpg", alt: "Chocolate cupcakes with gold glitter toppers for a celebration", href: "https://www.instagram.com/veiledsweets/" },
+    { src: "/images/treats/cupcakes-baby-shower.jpg", alt: "Pink and blue cupcakes for a baby shower", href: "https://www.instagram.com/veiledsweets/" },
+    { src: "/images/treats/red-velvet-cake.jpg", alt: "Red velvet cake", href: "https://www.instagram.com/veiledsweets/" },
+    { src: "/images/treats/dipped-oreo-pop.jpg", alt: "Candy-dipped Oreo pop with pearl sprinkles", href: "https://www.instagram.com/veiledsweets/" },
+    { src: "/images/treats/dipped-pretzels.jpg", alt: "Dipped pretzels wrapped as party favors", href: "https://www.instagram.com/veiledsweets/" },
+    { src: "/images/treats/oreo-cheesecake-minis.jpg", alt: "Mini Oreo cheesecakes", href: "https://www.instagram.com/veiledsweets/" },
   ] satisfies GalleryImage[],
 
   // ── Social showcase (homepage) ─────────────────────────────────────

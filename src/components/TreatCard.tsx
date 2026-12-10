@@ -21,10 +21,8 @@ export function TreatCard({ treat, preload = false }: { treat: Treat; preload?: 
         )}
       </div>
       <div className="p-6">
-        <div className="flex items-baseline justify-between gap-3">
-          <h3 className="font-serif text-2xl font-semibold text-cocoa">{treat.name}</h3>
-          {treat.priceHint && <p className="shrink-0 text-sm font-medium text-caramel">{treat.priceHint}</p>}
-        </div>
+        <h3 className="font-serif text-2xl font-semibold text-cocoa">{treat.name}</h3>
+        {treat.priceHint && <p className="mt-1 text-sm font-semibold text-rose-deep">{treat.priceHint}</p>}
         <p className="mt-2 text-[15px] leading-relaxed text-mocha">{treat.description}</p>
         <a
           href={siteConfig.instagram.dmUrl}
